@@ -1,14 +1,14 @@
 # Essential Dev Skills
 
-**The critical engineering skills tutorials and AI coding agents routinely skip.**
+**Production engineering, security, UX physics, and anti-slop standards that tutorials and AI coding agents routinely skip.**
 
-Modern AI tools make it fast to ship a working prototype, yet most generated apps fail on the exact details that separate a fragile demo from production software: server-side security, atomic transactions, accessible motion, and tactile UI craft. This repository packages battle-tested engineering standards into lightweight, context-efficient `SKILL.md` modules for developers and newcomers entering tech.
+AI coding tools ship working prototypes quickly, yet generated apps routinely fail on server-side security, atomic database state, perceptual UX ergonomics, 60fps motion choreography, and visual restraint. This repository packages five zero-bloat Agent Skills (`SKILL.md`) designed to turn fragile prototypes into production-grade software.
 
 ---
 
 ## Quick Install
 
-Install all skills globally across **Claude Code**, **Antigravity CLI**, **Gemini CLI**, **Cursor**, and **Windsurf** using the [Skills CLI](https://skills.sh):
+Install all five skills globally across **Claude Code**, **Antigravity CLI**, **Gemini CLI**, **Cursor**, and **Windsurf** using the [Skills CLI](https://skills.sh):
 
 ```bash
 npx skills add suchetkumbar/essential-dev-skills -g -y
@@ -18,17 +18,23 @@ Or install an individual skill:
 
 ```bash
 npx skills add suchetkumbar/essential-dev-skills --skill app-security-hardening -g -y
+npx skills add suchetkumbar/essential-dev-skills --skill cut-the-slop -g -y
+npx skills add suchetkumbar/essential-dev-skills --skill perceptual-motion-ux -g -y
+npx skills add suchetkumbar/essential-dev-skills --skill interactive-studio -g -y
+npx skills add suchetkumbar/essential-dev-skills --skill portfolio-components -g -y
 ```
 
 ---
 
 ## Included Skills
 
-| Skill | Focus Area | What It Enforces |
+| Skill | Focus Area | Concrete Rules & Capabilities |
 | :--- | :--- | :--- |
-| **`app-security-hardening`** | Confidentiality & Zero-Trust Backend Security | Closes 14 common loopholes in AI-assisted and full-stack apps: XSS in usernames, IDOR URL tampering, `/admin` bypasses, exposed browser keys, prompt injection, signup privilege escalation, price tampering, fake payment callbacks, coupon race conditions, negative quantities, OTP brute force, SQL/NoSQL injection & RLS, `.env` Git leaks, and malicious file uploads. |
-| **`interactive-studio`** | 60fps Web Motion & Shader Engineering | Replaces no-code motion suites with deterministic code across three pillars: scroll-driven 3D Spline choreography, Apple-style scroll-scrubbed canvas/video sequences, and tactile UI polish (Lenis smooth scroll, `quickTo` cursors, grain/grid overlays, zero-dependency split-text reveals, and WebGL2 fluid shaders). |
-| **`portfolio-components`** | High-Craft Interactive UI Components | Implements 10 signature showcase components with strict GPU and reduced-motion guardrails: Dot Matrix Reveal, Liquid Distortion, Particle Morph, Record Wall, Rift Transition, Floral Scramble, Grid Collage, Book Flip, Warped Grid, and Walkthrough Zoom. |
+| **`app-security-hardening`** | Confidentiality & Zero-Trust Backend Security | Closes **14 loopholes** in full-stack and AI-assisted apps: XSS in usernames, IDOR URL tampering, `/admin` access bypasses, exposed browser API keys, AI prompt injection, signup privilege escalation, client price tampering, unverified payment callbacks, coupon/credit race conditions, negative order quantities, OTP brute force, SQL/NoSQL injection & missing RLS, `.env` Git leaks, and malicious file uploads. |
+| **`cut-the-slop`** | Anti-Slop Product, UI & Copy Refactoring | Enforces **20+ product and code standards** with Build/Audit modes and a `PASS/FAIL` delivery gate: distinctive product naming, named offers, single primary CTA, active-voice evidence-backed copy, removal of fake badges/vanity metrics/internal labels, 1 accent color, solid edit fills, purple-gradient removal, simplified type scales, merged navigation (`<= 5` links), flattened containers, Gestalt grouping, grid baseline alignment, decorative icon removal, seamless image blending, Higgsfield art-directed assets, progressive disclosure, and comment hygiene. |
+| **`perceptual-motion-ux`** | Cognitive UX Laws & Physical Animation Physics | Unifies **19 principles** with quantitative thresholds: Fitts's Law (`>= 44×44px` targets), Hick's Law (`<= 5–7` choices), Doherty Threshold (`< 400ms` feedback), Von Restorff Effect, Frequency of Use, Peak-End Rule, Squash & Stretch, Anticipation, Origin Awareness, Follow Through, Slow In/Out easing, Arcs, Timing, Exaggeration, Secondary Action, Solid Drawing, Staggering, Rubber Banding, and Interruptible Motion. |
+| **`interactive-studio`** | 60fps Web Motion & WebGL2 Shader Engineering | Replaces no-code motion suites with deterministic open-source code across three pillars: scroll-driven 3D Spline choreography, Apple-style scroll-scrubbed WebP canvas/all-intra video sequences, and tactile UI polish (Lenis smooth scroll, `quickTo` cursors, grain/grid overlays, zero-dependency split-text reveals, and interactive WebGL2 fluid shaders). |
+| **`portfolio-components`** | High-Craft Interactive Showcase Components | Implements **10 signature components** with strict GPU and `prefers-reduced-motion` guardrails: Dot Matrix Reveal, Liquid Distortion, Particle Morph, Record Wall, Rift Transition, Floral Scramble, Grid Collage, Book Flip, Warped Grid, and Walkthrough Zoom. |
 
 ---
 
@@ -40,7 +46,11 @@ essential-dev-skills/
 └── skills/
     ├── app-security-hardening/
     │   └── SKILL.md
+    ├── cut-the-slop/
+    │   └── SKILL.md
     ├── interactive-studio/
+    │   └── SKILL.md
+    ├── perceptual-motion-ux/
     │   └── SKILL.md
     └── portfolio-components/
         └── SKILL.md
@@ -48,8 +58,8 @@ essential-dev-skills/
 
 ---
 
-## How It Works
+## Design Philosophy
 
-* **Automatic Triggering:** Once linked globally, your coding agent automatically loads the matching skill whenever you build authentication, checkout flows, file uploads, landing pages, or interactive UI components.
-* **Lean Context Footprint:** Every `SKILL.md` uses structured rules, parameter matrices, and checklists without bloated boilerplate so your agent stays fast and focused.
-* **Built-In Guardrails:** Every skill enforces framework cleanup, accessibility (`prefers-reduced-motion`, ARIA labels), and fail-closed server validation by default.
+* **Lean Context Footprint:** Every `SKILL.md` relies on structured rules, quantitative parameter matrices, and `PASS/FAIL` checklists without bloated code snippets so your coding agent stays fast and accurate.
+* **Fail-Closed & Accessible by Default:** Security rules enforce server-side authority and atomic transactions; UI and motion rules enforce `prefers-reduced-motion`, ARIA semantics, and GPU-composited properties (`transform`, `opacity`, `clip-path`).
+* **Zero Vendor Lock-In:** Built entirely on open web standards and standard libraries—no paid plugin subscriptions, watermarked scripts, or SaaS injectors.
